@@ -1,6 +1,6 @@
 # AI 리터러시 초급 총정리 (스킬 01~24)
 
-Codepresso SkillFit **AI 리터러시 · Beginner** 24스킬 시험 대비 합본이다. 각 스킬은 `skills/NN.md`와 같다.
+이 저장소는 Codepresso 초급 두 과정이다. 이 문서는 **AI 리터러시 · Beginner** 24스킬 합본이고, **AI Agent 기반 업무 효율화 · Beginner**는 [ai-agent/](ai-agent/)에 있다. 각 스킬은 `skills/NN.md`와 같다.
 
 읽는 순서: 핵심 요약 → 강의·표 → 문제(선택지·정답·해설·오답) → 맨 끝 함정. 시험 직전에는 [한 장 암기 노트](AI-리터러시-초급-암기노트.md)를 본다.
 
